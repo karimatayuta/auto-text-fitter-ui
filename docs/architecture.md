@@ -8,8 +8,14 @@ TypeScriptに不慣れな開発者でも、どこに何を書くべきかを迷�
 
 - `components`
 - 画面描画のみ担当。副作用を持たない。
+- `components/control-panel`
+- 設定パネルをセクション単位に分割し、1ファイルあたりの責務を限定。
+- `components/preview`
+- プレビュー本体とメタ情報を分離し、変更影響範囲を小さくする。
 - `hooks`
 - 画面で使う状態と操作の束ね役。UIイベントとサービス呼び出しを接続する。
+- `hooks/useOverflowDetector.ts`
+- プレビュー固有の測定ロジックをUIから切り離して再利用可能化。
 - `model`
 - 型、定数、テーマ定義。ドメイン知識を集約。
 - `services`
@@ -35,3 +41,4 @@ TypeScriptに不慣れな開発者でも、どこに何を書くべきかを迷�
 - 状態遷移の変更: `hooks`
 - 設定値/初期値の変更: `model/editorConstants.ts`
 - 数学ロジック/ファイル出力: `utils`
+- プレビューstyle計算: `utils/previewStyles.ts`

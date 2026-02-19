@@ -65,9 +65,13 @@ bun run test:e2e
 ```text
 features/editor/
   components/   UI部品
+    control-panel/  設定UIのセクション分割
+    preview/        プレビュー表示のセクション分割
   hooks/        状態管理・操作ロジック
+    useOverflowDetector.ts  オーバーフロー判定専用hook
   model/        型・定数・テーマ定義
   utils/        純粋関数と副作用ユーティリティ
+    previewStyles.ts  プレビュー用style計算
 tests/e2e/      主要フローの回帰E2E
 docs/           設計・テスト・進捗ドキュメント
 ```

@@ -21,6 +21,9 @@
 - [x] 設計書 (`docs/architecture.md`) とテスト方針 (`docs/testing.md`) を追加
 - [x] AI最適化機能を削除（UI/状態/依存/サービス）
 - [x] 他エンジニア向け導入手順をREADMEへ追加
+- [x] 100行超ファイルを分割し、100行超をゼロ化
+- [x] `ControlPanel` をセクション別コンポーネントへ分割
+- [x] `PreviewBox` を canvas/metadata + hook/utils へ分割
 
 ## Blocked
 
