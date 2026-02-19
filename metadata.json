@@ -1,0 +1,5 @@
+{
+  "name": "AutoSlide Text Fitter",
+  "description": "スライド資料作成時のテキストボックス調整を自動化するツール。指定されたサイズに合わせてマルチカラム（段組み）やフォントサイズを最適化し、Gemini AIが文章の要約や構成案も提案します。",
+  "requestFramePermissions": []
+}

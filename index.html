@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoSlide Text Fitter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Markdown基本的なスタイリングの補完 */
+      .markdown-body ul { list-style-type: disc; padding-left: 1.5em; margin-bottom: 1em; }
+      .markdown-body ol { list-style-type: decimal; padding-left: 1.5em; margin-bottom: 1em; }
+      .markdown-body h1 { font-size: 1.5em; font-weight: bold; margin-bottom: 0.5em; border-bottom: 1px solid currentColor; }
+      .markdown-body h2 { font-size: 1.25em; font-weight: bold; margin-bottom: 0.5em; }
+      .markdown-body code:not(pre code) { padding: 0.2em 0.4em; border-radius: 3px; background-color: rgba(120, 120, 120, 0.1); }
+      .markdown-body blockquote { border-left: 4px solid rgba(120, 120, 120, 0.3); padding-left: 1em; color: gray; }
+      
+      /* ルート要素の最小高さを確保 */
+      #root { min-height: 100vh; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
